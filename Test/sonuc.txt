@@ -1,0 +1,21 @@
+t=1 smoke_raw=2500 temp_raw=1800 adc_ok=1 state=NORMAL alarm_out=0
+t=2 smoke_raw=2600 temp_raw=1000 adc_ok=1 state=NORMAL alarm_out=0
+t=3 smoke_raw=2600 temp_raw=1000 adc_ok=1 state=NORMAL alarm_out=0
+t=4 smoke_raw=2400 temp_raw=1900 adc_ok=1 state=NORMAL alarm_out=0
+t=5 smoke_raw=2600 temp_raw=1000 adc_ok=1 state=NORMAL alarm_out=0
+t=6 smoke_raw=2600 temp_raw=1000 adc_ok=1 state=NORMAL alarm_out=0
+t=7 smoke_raw=2600 temp_raw=1000 adc_ok=1 state=ALARM alarm_out=1
+t=8 smoke_raw=2600 temp_raw=1000 adc_ok=1 state=ALARM alarm_out=1
+t=9 smoke_raw=1000 temp_raw=1000 adc_ok=1 state=ALARM alarm_out=1
+t=10 smoke_raw=1000 temp_raw=1000 adc_ok=1 state=ALARM alarm_out=1
+t=11 smoke_raw=1000 temp_raw=1000 adc_ok=1 state=NORMAL alarm_out=0
+t=12 smoke_raw=0 temp_raw=1000 adc_ok=1 state=FAULT alarm_out=0
+t=13 smoke_raw=1000 temp_raw=1900 adc_ok=1 state=NORMAL alarm_out=0
+t=14 smoke_raw=1000 temp_raw=1900 adc_ok=1 state=NORMAL alarm_out=0
+t=15 smoke_raw=1000 temp_raw=1900 adc_ok=1 state=ALARM alarm_out=1
+t=16 smoke_raw=1000 temp_raw=4095 adc_ok=1 state=FAULT alarm_out=1
+t=17 smoke_raw=1000 temp_raw=1000 adc_ok=1 state=ALARM alarm_out=1
+t=18 smoke_raw=0 temp_raw=0 adc_ok=0 state=FAULT alarm_out=1
+t=19 smoke_raw=1000 temp_raw=1000 adc_ok=1 state=ALARM alarm_out=1
+t=20 smoke_raw=1000 temp_raw=1000 adc_ok=1 state=NORMAL alarm_out=0
+PASS - 20/20
