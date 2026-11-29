@@ -2,6 +2,8 @@
 
 STM32F401RET6 için C ve STM32 HAL ile geliştirdiğim bir yangın alarmı prototipi. Sistem duman ve sıcaklık girişlerini saniyede bir okur. Bir sensör art arda üç ölçümde eşiği aşarsa LED ve buzzer devreye girer. Her ölçümün sonucu UART üzerinden izlenebilir.
 
+![STM32CubeMX pin görünümü: STM32F401RETx üzerinde ADC, USART2, alarm LED’i, buzzer ve sıfırlama butonu pinleri](docs/cubemx-pinout.png)
+
 ![Duman ve sıcaklık girişlerinden ADC1'e, karar mantığına, LED ve buzzer ile UART çıkışlarına giden akış. TIM2 örneklemeyi, PC13 alarm sıfırlamayı yönetir.](docs/sistem-akisi.svg)
 
 [**Teknik doküman (PDF)**](docs/FireAlarm_Teknik_Dokuman.pdf) · [CubeMX yapılandırması](FireAlarm_Stm_Bg_8.ioc) · [Uygulama kodu](Core/Src/main.c) · [Test çıktısı](Test/sonuc.txt)
