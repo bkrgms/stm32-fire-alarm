@@ -26,7 +26,7 @@ static char uart[128];
 #define __HAL_ADC_GET_FLAG(handle,flag) 0
 #define HAL_UART_Transmit(handle,data,length,timeout) memcpy(uart,data,(length)+1)
 C
-awk '/\/\* USER CODE BEGIN 0 \*\//{on=1;next} /\/\* USER CODE END 0 \*\//{on=0} on' "$src" >> "$tmp/check.c"
+awk '/^#include <stdbool.h>/{on=1} /^int main\(void\)/{exit} on' "$src" >> "$tmp/check.c"
 cat >> "$tmp/check.c" <<'C'
 static void button(unsigned down, unsigned duration)
 {
